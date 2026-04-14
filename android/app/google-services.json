@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "994285828211",
+    "project_id": "coba-9adbe",
+    "storage_bucket": "coba-9adbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994285828211:android:4899addf83a757f7bcd206",
+        "android_client_info": {
+          "package_name": "com.example.firebasecrud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHTuKYak4FJTD5C0WK16gmG6EaV-0Hj1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994285828211:android:c25ecf28184edd20bcd206",
+        "android_client_info": {
+          "package_name": "com.example.local_database"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHTuKYak4FJTD5C0WK16gmG6EaV-0Hj1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
